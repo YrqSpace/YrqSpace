@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**YrqSpace/YrqSpace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# tinkerlog
 
-Here are some ideas to get you started:
+学生，写博客，折腾站点和一些小项目。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[博客 tinky.eu.cc](https://tinky.eu.cc) · [评论区 tink'say](https://say.tinky.eu.cc)
+
+</div>
+
+## 关于我
+
+- 用 Hugo + hugo-theme-stack 搭了个人博客
+- 评论区用 Waline，自己部署在 Vercel 上
+- 偶尔写点 PowerShell 脚本偷懒
+
+## 联系
+
+- 博客：https://tinky.eu.cc
+- GitHub：YrqSpace

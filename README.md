@@ -14,12 +14,12 @@
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/YrqSpace/hugo-main"><h1>📝</h1></a>
+    <td width="50%" height="260" align="center">
+      <a href="https://github.com/YrqSpace/hugo-main"><h1 style="font-size:120px;line-height:1">📝</h1></a>
       <b>博客源码 · tinky.eu.cc</b>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/YrqSpace/walime"><h1>💬</h1></a>
+    <td width="50%" height="260" align="center">
+      <a href="https://github.com/YrqSpace/walime"><h1 style="font-size:120px;line-height:1">💬</h1></a>
       <b>评论区服务端 · tink'say</b>
     </td>
   </tr>
@@ -38,3 +38,8 @@
 - 用 Hugo + hugo-theme-stack 搭了个人博客
 - 评论区用 Waline，自己部署在 Vercel 上
 - 偶尔写点 PowerShell 脚本偷懒
+
+## 联系
+
+- GitHub：YrqSpace
+- 邮箱：YrqSpace@users.noreply.github.com
